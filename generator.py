@@ -37,7 +37,7 @@ def generate_puzzle(
         return (size, {}, empty_walls, {}) if return_solution else (size, {}, empty_walls)
 
     upper_len = min(6, max_length) if max_length is not None else 6
-    lower_len = min(3, upper_len)
+    lower_len = min(1, upper_len)
 
     for _ in range(max_attempts):
         visited_global = set()
